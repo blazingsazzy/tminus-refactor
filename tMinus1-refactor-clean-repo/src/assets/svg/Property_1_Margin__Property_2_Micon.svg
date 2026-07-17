@@ -1,0 +1,22 @@
+<svg width="51" height="54" viewBox="0 0 51 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_2005_37)">
+<path opacity="0.4" d="M31.78 11.8C31.28 11.8 30.88 12.2 30.88 12.7V17.35C30.88 17.85 31.28 18.25 31.78 18.25C32.28 18.25 32.68 17.85 32.68 17.35V12.7C32.68 12.2 32.28 11.8 31.78 11.8Z" fill="#747E87"/>
+<path d="M25.27 25.75C24.77 25.75 24.37 26.15 24.37 26.65V31.3C24.37 31.8 24.77 32.2 25.27 32.2C25.77 32.2 26.17 31.8 26.17 31.3V26.65C26.17 26.16 25.77 25.75 25.27 25.75Z" fill="#5ED5A8"/>
+<path opacity="0.4" d="M18.76 11.8C18.26 11.8 17.86 12.2 17.86 12.7V17.35C17.86 17.85 18.26 18.25 18.76 18.25C19.26 18.25 19.66 17.85 19.66 17.35V12.7C19.66 12.2 19.25 11.8 18.76 11.8Z" fill="#747E87"/>
+<path opacity="0.4" d="M20.62 20.17H16.9C16.4 20.17 16 20.57 16 21.07C16 21.57 16.4 21.97 16.9 21.97H17.86V31.3C17.86 31.8 18.26 32.2 18.76 32.2C19.26 32.2 19.66 31.8 19.66 31.3V21.97H20.62C21.12 21.97 21.52 21.57 21.52 21.07C21.52 20.57 21.11 20.17 20.62 20.17Z" fill="#747E87"/>
+<path opacity="0.4" d="M33.64 20.17H29.92C29.42 20.17 29.02 20.57 29.02 21.07C29.02 21.57 29.42 21.97 29.92 21.97H30.88V31.3C30.88 31.8 31.28 32.2 31.78 32.2C32.28 32.2 32.68 31.8 32.68 31.3V21.97H33.64C34.14 21.97 34.54 21.57 34.54 21.07C34.54 20.57 34.14 20.17 33.64 20.17Z" fill="#747E87"/>
+<path d="M27.13 22.03H26.17V12.7C26.17 12.2 25.77 11.8 25.27 11.8C24.77 11.8 24.37 12.2 24.37 12.7V22.03H23.41C22.91 22.03 22.51 22.43 22.51 22.93C22.51 23.43 22.91 23.83 23.41 23.83H27.13C27.63 23.83 28.03 23.43 28.03 22.93C28.03 22.43 27.63 22.03 27.13 22.03Z" fill="#5ED5A8"/>
+</g>
+<defs>
+<filter id="filter0_d_2005_37" x="0" y="0.799988" width="50.54" height="52.4" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="8"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.368627 0 0 0 0 0.835294 0 0 0 0 0.658824 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2005_37"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2005_37" result="shape"/>
+</filter>
+</defs>
+</svg>
